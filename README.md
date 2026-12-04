@@ -67,8 +67,8 @@
      It appears after the workflow runs once (Actions tab → "Generate snake" → Run workflow). -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NishkranthReddyCheedu/NishkranthReddyCheedu/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/NishkranthReddyCheedu/NishkranthReddyCheedu/github-snake.svg" alt="Contribution snake" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NishkranthReddyCheedu/NishkranthReddyCheedu/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/NishkranthReddyCheedu/NishkranthReddyCheedu/output/github-snake.svg" alt="Contribution snake" />
   </picture>
 </p>
 
